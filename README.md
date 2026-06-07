@@ -31,7 +31,7 @@ Système temps réel d'analyse du comportement du conducteur via webcam. Le modu
 
 ```bash
 # Cloner ou télécharger le projet
-git clone <url-du-projet>
+git clone https://github.com/ahmatissa08/Detecteur-de-Conduite-Dangereuse
 cd driving-danger-detector
 
 # Installer les dépendances
